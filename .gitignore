@@ -1,0 +1,42 @@
+# Arquivo .gitignore para o projeto Text-to-SQL RAG
+
+# ── Segurança: NUNCA versionar credenciais ────────────────────────────────────
+.env
+
+# ── ChromaDB (banco vetorial local — pode ser grande) ────────────────────────
+chroma_db/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+
+# ── Ambientes virtuais ────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── IDEs e editores ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Distribuição Python ───────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+
+# ── Dados Locais e Logs da API ───────────────────────────────────────────────
+sessions.db
+sessions.db-journal
+sessions.json
